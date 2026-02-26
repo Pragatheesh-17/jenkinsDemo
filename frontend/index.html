@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jenkins Pipeline Tester</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Jenkins Pipeline Tester</h1>
+    <p class="subtitle">Trigger pipeline builds and check latest status.</p>
+
+    <section class="card">
+      <h2>Connection</h2>
+      <div class="grid">
+        <label>
+          Jenkins URL
+          <input id="baseUrl" placeholder="http://localhost:8080" />
+        </label>
+        <label>
+          Job Name
+          <input id="jobName" placeholder="my-pipeline-job" />
+        </label>
+        <label>
+          Username
+          <input id="username" placeholder="jenkins-user" />
+        </label>
+        <label>
+          API Token
+          <input id="apiToken" type="password" placeholder="token" />
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Build Options</h2>
+      <div class="grid">
+        <label>
+          Branch (optional)
+          <input id="branch" placeholder="main" />
+        </label>
+      </div>
+      <div class="actions">
+        <button id="triggerBtn">Trigger Build</button>
+        <button id="statusBtn" class="secondary">Check Latest Build</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Output</h2>
+      <pre id="output">Ready.</pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
